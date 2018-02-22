@@ -14,6 +14,6 @@ The **pattern** attribute specifies a [regular expression](https://developer.moz
 
 Possible SQL injections are described in [server.js](https://github.com/twlinux/lets-talk/blob/master/server/server.js). See [README.md#vulnerabilities](https://github.com/twlinux/lets-talk/blob/master/README.md#vulnerabilities)
 
-[Trick the boolean logic to force unexpected results.](https://github.com/twlinux/lets-talk/blob/a1f164c99261a921882c9320d2f666b59169d67b/server/server.js#L83)
+[Trick the boolean logic to force unexpected results.](https://github.com/twlinux/lets-talk/blob/b360b7c5b5af7b602bf375588ba12c9a415916f8/server/server.js#L83)
 
-[Use creative exploits of the API usage to dump sensitive information.](https://github.com/twlinux/lets-talk/blob/a1f164c99261a921882c9320d2f666b59169d67b/server/server.js#L226)
+[Use creative exploits of the API usage to dump sensitive information.](https://github.com/twlinux/lets-talk/blob/b360b7c5b5af7b602bf375588ba12c9a415916f8/server/server.js#L226)
