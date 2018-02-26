@@ -1,0 +1,3 @@
+Easiest thing to do is to run this stuff in a VM. If you're unafraid of the terminal, I recommend downloading the [OSBoxes Arch Linux](https://www.osboxes.org/arch-linux/) image because `docker-compose` from its repository is up to date.
+
+Or, you can try my ultra-hacky `win` branch. I'll fix it later, because I need to study calculus...
