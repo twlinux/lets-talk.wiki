@@ -15,3 +15,5 @@ Some workarounds regarding container management are implemented by the docker-co
 The method of resetting your MySQL database is very messy. Good luck.
 
 Might be fixed in the future...
+
+https://i.redd.it/7cwh3vu6l7bz.jpg
