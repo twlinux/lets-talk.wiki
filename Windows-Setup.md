@@ -16,4 +16,4 @@ The method of resetting your MySQL database is very messy. Good luck.
 
 Might be fixed in the future...
 
-https://i.redd.it/7cwh3vu6l7bz.jpg
+![old man yells at cloud](https://i.redd.it/7cwh3vu6l7bz.jpg)
